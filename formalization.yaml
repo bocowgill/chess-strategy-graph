@@ -25,8 +25,8 @@ project:
   license: "Apache-2.0"
 
 classification:
-  arxiv: ["math.CO", "cs.GT"]
-  msc2020: ["91A46", "05C57", "05C30"]
+  arxiv: ["math.CO", "cs.GT", "cs.CC", "cs.DM", "cs.DS", "econ.TH"]
+  msc2020: ["91A46", "91A05", "91A43", "91A50", "05C57", "05C30", "05C35", "68R10"]
 
 sources:
   - title: "A tiny strategy with an exponentially large explicit graph"

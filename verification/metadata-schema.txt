@@ -1,1 +1,1 @@
-PASS: formalization.yaml v0.4 schema, nine declaration records and confirmed author-reviewed status.
+PASS: formalization.yaml v0.4 schema, six arXiv and eight MSC2020 codes in the pinned Palomar taxonomies, nine result records, and confirmed author-reviewed status.
