@@ -1,0 +1,20 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "Solution",
+  "theorem_names": [
+    "Chess.Strip.uniform",
+    "Chess.Strip.drawnP",
+    "Chess.Strip.drawnQ",
+    "Chess.Strip.lowerP",
+    "Chess.Strip.lowerQ",
+    "Chess.Strip.upperP",
+    "Chess.Strip.upperQ",
+    "Chess.Strip.sharp_growth",
+    "Chess.Strip.white_exact"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

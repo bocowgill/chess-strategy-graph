@@ -1,0 +1,14 @@
+PASS: supplemental Gardneranalysis.pgn contains the 31-ply endpoint
+Source SHA-256 1baee3ab4ab6497d022b71e866e21c0790691ce518e9c83080c61714dbf87549
+  b c d e f
+6 . . . k .
+5 p . p . p
+4 P . P p P
+3 . B . K .
+2 . . . . .
+black to play
+Kf6 Kd6
+Exact matching leaf count 1
+The archived copy was read by the W007 oracles.parse and mini.line
+replay routines with the published URL and recorded checksum.
+This is a bounded source-provenance replay, not a premise of Solution.

@@ -1,0 +1,203 @@
+{
+  "base_revision": "5c8e658bc8bd12392a3bbfa9a97540fc0d94ca6d",
+  "description": "Working-tree W007 generalized strip results. Source snapshot remains preserved in the research worktree; module-mode port is local to this package.",
+  "files": [
+    {
+      "path": "ChessPerfectPlay/Chess5154/FourSites.lean",
+      "sha256": "94cad270bf405be3eb08546f496858e452c669344f84b2dca34269eda4a8a905",
+      "initial_port_sha256": "c4ffed450b94107ab30f03e008f6da51d7d0c4a6a045717b73169bcf72fd2872",
+      "port": "Module header/public visibility",
+      "ported_sha256": "c4ffed450b94107ab30f03e008f6da51d7d0c4a6a045717b73169bcf72fd2872"
+    },
+    {
+      "path": "ChessPerfectPlay/Chess5154/StripCharge.lean",
+      "sha256": "bd06a1d68deb65d5b586b2d3bd73e414f7db581249036301d4a8388e7bb28301",
+      "initial_port_sha256": "7722331346698f14e14bb0cd935e5c0522a8ef7f73a3760fd85184e5c9ffcaf1",
+      "port": "Module header/public visibility",
+      "ported_sha256": "7722331346698f14e14bb0cd935e5c0522a8ef7f73a3760fd85184e5c9ffcaf1"
+    },
+    {
+      "path": "ChessPerfectPlay/Chess5154/StripEffect.lean",
+      "sha256": "3593b34ae698300258ec44b8b1dcab81a1569216fba5525b7e0287e83289083e",
+      "initial_port_sha256": "fcb69e36e7cc3ae650c4cd36b385b6f624b7e751f5ff146fe8598076cdfa6552",
+      "port": "Module header/public visibility; update deprecated if_* tactic lemma names to their Lean 4.35 ite_* aliases",
+      "ported_sha256": "fe6bdad0e8986d7f07165c11ea62ab7e8c1f835d1027fd3d9bc6867c95205e18"
+    },
+    {
+      "path": "ChessPerfectPlay/Chess5154/StripFamilies.lean",
+      "sha256": "bcd681dd856544702c3e7dc0a9fd72c88f0ae897fc73b9764947b27745137d7c",
+      "initial_port_sha256": "28958d3784d4466bb81cbbe9806c0401a194422ea3a2e659c66b720cda6e295e",
+      "port": "Module header/public visibility",
+      "ported_sha256": "28958d3784d4466bb81cbbe9806c0401a194422ea3a2e659c66b720cda6e295e"
+    },
+    {
+      "path": "ChessPerfectPlay/Chess5154/StripGrowth.lean",
+      "sha256": "2e0363b7bcaf6b65943b2bc3d6adddaefae39c76e27ba305e049a7c902af035d",
+      "initial_port_sha256": "5dda593513c8c7254c19e12afe16d374ac37c33b295356365f25a306f56454ba",
+      "port": "Module header/public visibility; scoped maxHeartbeats 1000000 for visit (elaboration only)",
+      "ported_sha256": "4ccaf4d31655af17f7bc3f7a4b2b285e2c93b2313584153eefdad8689cf3275c"
+    },
+    {
+      "path": "ChessPerfectPlay/Chess5154/StripGuard.lean",
+      "sha256": "35a9dd0bdb37c4fc1929ff06d41fabc6282abfa429b92d7df5c6c1e4ca996c06",
+      "initial_port_sha256": "115fabe08516da82e94f476841287ebc6fb9ad4bcc99c0c2abbf886e7ecad258",
+      "port": "Module header/public visibility; update deprecated if_* tactic lemma names to their Lean 4.35 ite_* aliases",
+      "ported_sha256": "d7e960f7b0ff6b2442765dfb5d3852bc7af6a8d537644879dcf3fb33c34f5304"
+    },
+    {
+      "path": "ChessPerfectPlay/Chess5154/StripMobile.lean",
+      "sha256": "87dd20975a0dd796cd52eb276d8590af6f0f5ffdb8b7d2fa0d88e7bb35399368",
+      "initial_port_sha256": "a07dba62410776f5e396dd3e81a1205ff23f7cee0afeb479b79dc36ecdceff26",
+      "port": "Module header/public visibility; update deprecated if_* tactic lemma names to their Lean 4.35 ite_* aliases",
+      "ported_sha256": "0cfda3cfde5304000bdf632e4b7b40f8cc8b35398b9effd2fdf785a15db59a4d"
+    },
+    {
+      "path": "ChessPerfectPlay/Chess5154/StripMoves.lean",
+      "sha256": "225706889188e4816917e3fd4453284650f19d886b963ad32528c0aee7d29e1d",
+      "initial_port_sha256": "35bc54d300f33e92bca5dadad53de890de6e9a780949aa87e371db2221f48d47",
+      "port": "Module header/public visibility; update deprecated if_* tactic lemma names to their Lean 4.35 ite_* aliases",
+      "ported_sha256": "c4d9815701f4087e44db9c21f90e0a0678a3a209d2089017234a546cb38ddc81"
+    },
+    {
+      "path": "ChessPerfectPlay/Chess5154/StripPawn.lean",
+      "sha256": "bea146543222dd091bb5b23a3304aee03ec98d9666b868254c5c08f7a9afcd74",
+      "initial_port_sha256": "1925c136bc51cf756fbb5d1a9c9ef3d3217d58ee704f439bccb1f9a334c8737e",
+      "port": "Module header/public visibility; update deprecated if_* tactic lemma names to their Lean 4.35 ite_* aliases",
+      "ported_sha256": "fb784bdfc7885baa35005dc48b34b6f71ec74f45bed2f5f8791755e1e9c5bc94"
+    },
+    {
+      "path": "ChessPerfectPlay/Chess5154/StripProgram.lean",
+      "sha256": "505821bb389da50a767065bcdfbbfdc258ef7dd17024402c0416f847e79be216",
+      "initial_port_sha256": "44946baa1676db3fc2bcccb5d4b0f89e07050bf703ab3875b01f1aa51a709e39",
+      "port": "Module header/public visibility",
+      "ported_sha256": "44946baa1676db3fc2bcccb5d4b0f89e07050bf703ab3875b01f1aa51a709e39"
+    },
+    {
+      "path": "ChessPerfectPlay/Chess5154/StripRate.lean",
+      "sha256": "8e0b71cc1276c784bb3167eb83ff3c053c0a69f208e1778ed13e0282309cd128",
+      "initial_port_sha256": "f6825dbe947249598dce4a89822f03959fd67848b2d7aa4e926a8de92a1339cf",
+      "port": "Module header/public visibility",
+      "ported_sha256": "f6825dbe947249598dce4a89822f03959fd67848b2d7aa4e926a8de92a1339cf"
+    },
+    {
+      "path": "ChessPerfectPlay/Chess5154/StripRight.lean",
+      "sha256": "2973466f331c4eacfcca8a8450e45415be766b77f79c875a9252b17fe1af0944",
+      "initial_port_sha256": "334cff3ab1c0760d84684e75d88d1e5c06e88ad4dfac3e061863a3c701dd025d",
+      "port": "Module header/public visibility",
+      "ported_sha256": "334cff3ab1c0760d84684e75d88d1e5c06e88ad4dfac3e061863a3c701dd025d"
+    },
+    {
+      "path": "ChessPerfectPlay/Chess5154/StripRules.lean",
+      "sha256": "267a3a8db65b4d80d6ef8644056a003a95cf8e50277158d6f8e7e6384b09b07a",
+      "initial_port_sha256": "b32a965d7e46a7d58f95bc64522af07bd1850854e9770265f5692d01d320baf2",
+      "port": "Module header/public visibility; use the exact extracted primitives in place of unrelated orthodox-game modules; explicit Color.casesOn recursor replaces the generated direction match, proved equal by cases in scripts/PortFidelity.lean",
+      "ported_sha256": "b708c7346e325855da700cdc696f368fb9ee70e636eb9669477a819149169627"
+    },
+    {
+      "path": "ChessPerfectPlay/Chess5154/StripShape.lean",
+      "sha256": "6713050e1602d81df84482494b880ae2bb3f5adeb477c61d323b5439227e1c1a",
+      "initial_port_sha256": "2a72dcd5396d4f6531f0c8aacb86ca13969a84d96364d79651a7fdc15e89e7c6",
+      "port": "Module header/public visibility",
+      "ported_sha256": "2a72dcd5396d4f6531f0c8aacb86ca13969a84d96364d79651a7fdc15e89e7c6"
+    },
+    {
+      "path": "ChessPerfectPlay/Chess5154/StripSquares.lean",
+      "sha256": "4688edda196cba95350cc7d8fdcf936d7966df736b32b29447d8abd525fb19a9",
+      "initial_port_sha256": "477d6a8bf551e9fbe955c1ff8736aa97ca09a92a57ecde133d3f5fcc5f046010",
+      "port": "Module header/public visibility",
+      "ported_sha256": "477d6a8bf551e9fbe955c1ff8736aa97ca09a92a57ecde133d3f5fcc5f046010"
+    },
+    {
+      "path": "ChessPerfectPlay/Chess5154/StripTiles.lean",
+      "sha256": "9e3c141e52172867769fd0ed7115a3089036f73c2061c43ace8855c158a29898",
+      "initial_port_sha256": "15e56dc9e658f61f4d422d3c6ceae65a4d48a60e57b93612801df69b0f630756",
+      "port": "Module header/public visibility",
+      "ported_sha256": "15e56dc9e658f61f4d422d3c6ceae65a4d48a60e57b93612801df69b0f630756"
+    },
+    {
+      "path": "ChessPerfectPlay/Chess5154/StripTokens.lean",
+      "sha256": "1b9b210f1fd4fea5210f14e3e42c4600e44c33f9fc630ccb707fde5db40ac606",
+      "initial_port_sha256": "42465cc4ad680f9470e48ad953d247323ff016c804e8c127093c9d4ae5dc7229",
+      "port": "Module header/public visibility",
+      "ported_sha256": "42465cc4ad680f9470e48ad953d247323ff016c804e8c127093c9d4ae5dc7229"
+    },
+    {
+      "path": "ChessPerfectPlay/Chess5154/StripUpper.lean",
+      "sha256": "e66f65bcd6ee329c65a2c3cc2663475a7af00a7659657ee5ec75d2482f46d2e8",
+      "initial_port_sha256": "41fce706b1cbe66dbe0eba6adaabf5170231727fa074a574ed4af11d53c61b8d",
+      "port": "Module header/public visibility",
+      "ported_sha256": "41fce706b1cbe66dbe0eba6adaabf5170231727fa074a574ed4af11d53c61b8d"
+    },
+    {
+      "path": "ChessPerfectPlay/Chess5154/StripWindow.lean",
+      "sha256": "0c83ba81a89680c531876bc3bfccb2fa212d3d7d34f70c6bfc19e91f218381e3",
+      "initial_port_sha256": "bc91c1a625112d83653b6ee526376dc80f9d8621c07cb390029be3aa82548c33",
+      "port": "Module header/public visibility",
+      "ported_sha256": "bc91c1a625112d83653b6ee526376dc80f9d8621c07cb390029be3aa82548c33"
+    }
+  ],
+  "primitive_extraction": {
+    "output": "ChessPerfectPlay/Chess5154/StripPrimitives.lean",
+    "initial_port_sha256": "822123dc3a4bbafd8a30e939986b97457ba5b1c3fc6b0bfc615aa84184e55499",
+    "inputs": [
+      {
+        "path": "ChessPerfectPlay/Chess5154/Frozen.lean",
+        "sha256": "8a8e517f2b2a8c8e42617424cd14e309b724deb154e1e7bfd45969414826e956"
+      },
+      {
+        "path": "ChessPerfectPlay/Chess5154/Play.lean",
+        "sha256": "e5e7219bdc118ec6e88be85586dd8751e9cfcbb77de42c54f74d81c1e0501a57"
+      }
+    ],
+    "declarations": [
+      "Chess.Color",
+      "Chess.Color.other",
+      "Chess.PieceKind",
+      "Chess.Piece",
+      "Chess.StrictlyBetween",
+      "Chess.Color.other_other",
+      "Chess.Color.other_of_ne"
+    ],
+    "ported_sha256": "822123dc3a4bbafd8a30e939986b97457ba5b1c3fc6b0bfc615aa84184e55499"
+  },
+  "targets": [
+    {
+      "source": "StripProgram.lean",
+      "name": "uniform"
+    },
+    {
+      "source": "StripFamilies.lean",
+      "name": "drawnP"
+    },
+    {
+      "source": "StripFamilies.lean",
+      "name": "drawnQ"
+    },
+    {
+      "source": "StripGrowth.lean",
+      "name": "lowerP"
+    },
+    {
+      "source": "StripGrowth.lean",
+      "name": "lowerQ"
+    },
+    {
+      "source": "StripFamilies.lean",
+      "name": "upperP"
+    },
+    {
+      "source": "StripFamilies.lean",
+      "name": "upperQ"
+    },
+    {
+      "source": "StripRate.lean",
+      "name": "sharp_growth"
+    },
+    {
+      "source": "StripTiles.lean",
+      "name": "white_exact"
+    }
+  ],
+  "toolchain": "leanprover/lean4:v4.35.0",
+  "mathlib": "56a005855ea17e0b0958f73ec801ae140b0a1679"
+}

@@ -1,0 +1,184 @@
+# yaml-language-server: $schema=https://raw.githubusercontent.com/mathlib-initiative/formalization.yaml/main/schema/formalization.schema.json
+version: "v0.4"
+
+project:
+  name: "A tiny strategy with an exponentially large explicit graph"
+  description: >-
+    On specified generalized Gardner chess positions on odd square boards of
+    side n = 2m + 5, both colors have a nonloss strategy that toggles one
+    piece between two fixed squares using a single occupancy test. With
+    m at least one, the minimum full Black defense graph for the second
+    family Q has order sqrt(n) times 2^n. Lean proves the integer bounds
+    n * 4^n <= 7168 * M^2 and M^2 <= 256 * n * 4^n for the minimum M,
+    using a universal lower bound and an explicit-graph existence bound.
+    White's exact minimum is 4n(n-4) for both families with m at least one.
+    Additional binomial graph bounds hold for the first and second families.
+    A graph counts distinct full placements with turn, shares transpositions
+    and includes all legal opposing responses at every represented opposing
+    turn. The movement rules are Gardner-style, with infinite play and
+    stalemate drawing, no castling or en passant, and no compulsory
+    repetition, move-count or dead-position termination. The roots are
+    specified diagrams and the size parameter is side length. The
+    one-query rule uses an already supplied board-access interface.
+  authors: ["Bo Cowgill"]
+  responsible_maintainers: ["Bo Cowgill"]
+  license: "Apache-2.0"
+
+classification:
+  arxiv: ["math.CO", "cs.GT"]
+  msc2020: ["91A46", "05C57", "05C30"]
+
+sources:
+  - title: "A tiny strategy with an exponentially large explicit graph"
+    authors: ["Bo Cowgill"]
+    type: "original-proof"
+    relationship: "other"
+    note: "The W007 local development and this formalization establish the parameterized graph bounds and one-test rules for the specified families. See novelty-audit.md for the scoped prior-work search."
+  - title: "Gardner's Minichess Variant is solved"
+    authors: ["Mehdi Mhalla", "Frédéric Prost"]
+    id: "https://arxiv.org/abs/1307.7118"
+    type: "paper"
+    relationship: "background"
+    location: "Sections 1–4 and the authors' supplemental analysis"
+    note: "The authors report a weak 5×5 solution and describe pawn blockades and shuttling strategies. The base diagram P_0 comes from their supplemental Gardneranalysis.pgn; the growing families and graph-size bounds are studied here independently of the original game's value."
+  - title: "Supplemental Gardner minichess analysis"
+    authors: ["Mehdi Mhalla", "Frédéric Prost"]
+    id: "https://membres-lig.imag.fr/prost/MiniChessResolution/"
+    type: "other"
+    relationship: "background"
+    location: "Gardneranalysis.pgn, leaf after 16.Bxc3"
+    note: "The exact diagram antecedent and archived-source hash are identified in novelty-audit.md."
+  - title: "Computing a perfect strategy for n × n chess requires time exponential in n"
+    authors: ["Aviezri S. Fraenkel", "David Lichtenstein"]
+    id: "https://doi.org/10.1016/0097-3165(81)90016-9"
+    type: "paper"
+    relationship: "background"
+    note: "The earlier EXPTIME result concerns the generalized-chess decision problem; the present bounds count explicit full vertices in a family of draws."
+  - title: "Synthesising succinct strategies in safety games with an application to real-time scheduling"
+    authors: ["Gilles Geeraerts", "Joël Goossens", "Thi-Van-Anh Nguyen", "Amélie Stainer"]
+    id: "https://doi.org/10.1016/j.tcs.2017.06.004"
+    type: "paper"
+    relationship: "background"
+    note: "Succinct representation of safety-game strategies by antichains."
+  - title: "Strategy Representation by Decision Trees in Reactive Synthesis"
+    authors: ["Tomáš Brázdil", "Krishnendu Chatterjee", "Jan Křetínský", "Viktor Toman"]
+    id: "https://doi.org/10.1007/978-3-319-89960-2_21"
+    type: "paper"
+    relationship: "background"
+    note: "Decision-tree and BDD strategy representations for graph games."
+  - title: "Scenic trails ascending from sea-level Nim to alpine chess"
+    authors: ["Aviezri S. Fraenkel"]
+    id: "https://arxiv.org/abs/math/9503222"
+    type: "paper"
+    relationship: "background"
+    note: "Established distinctions among strategy computation, input size and length of play."
+
+related_formalizations:
+  - id: "https://github.com/google-deepmind/formal-conjectures/pull/5216"
+    relationship: "builds-on"
+    note: "The prior chess model supplies the Color, Color.other, PieceKind, Piece and StrictlyBetween declarations, extracted from the W007 snapshot of revision a570f2e4e3d46b70799ce468c28a3bb333984a13. The generalized strip movement relation is defined in this project."
+
+status:
+  scope: >-
+    Uniform legal nonloss move rules and total legal policy existence, explicit
+    finite full-defense-graph cardinality bounds and exact White minima for
+    the specified clock-free generalized Gardner diagrams. The graphs count
+    placements with turn rather than program bits, proof length or machine
+    verification cost. The theorem uses the board side length. It does not
+    establish compulsory early-draw graph bounds, opening-family reachability,
+    or the orthodox initial game's value.
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms: ["propext", "Quot.sound", "Classical.choice"]
+  main_results:
+    - declaration: "Chess.Strip.uniform"
+      file: "ChessPerfectPlay/Chess5154/StripProgram.lean"
+      sorry_count: 0
+      axioms: ["propext", "Quot.sound", "Classical.choice"]
+      comparator_config: "comparator.json"
+      literature_dependencies: []
+    - declaration: "Chess.Strip.drawnP"
+      file: "ChessPerfectPlay/Chess5154/StripFamilies.lean"
+      sorry_count: 0
+      axioms: ["propext", "Quot.sound", "Classical.choice"]
+      comparator_config: "comparator.json"
+      literature_dependencies: []
+    - declaration: "Chess.Strip.drawnQ"
+      file: "ChessPerfectPlay/Chess5154/StripFamilies.lean"
+      sorry_count: 0
+      axioms: ["propext", "Quot.sound", "Classical.choice"]
+      comparator_config: "comparator.json"
+      literature_dependencies: []
+    - declaration: "Chess.Strip.lowerP"
+      file: "ChessPerfectPlay/Chess5154/StripGrowth.lean"
+      sorry_count: 0
+      axioms: ["propext", "Quot.sound", "Classical.choice"]
+      comparator_config: "comparator.json"
+      literature_dependencies: []
+    - declaration: "Chess.Strip.lowerQ"
+      file: "ChessPerfectPlay/Chess5154/StripGrowth.lean"
+      sorry_count: 0
+      axioms: ["propext", "Quot.sound", "Classical.choice"]
+      comparator_config: "comparator.json"
+      literature_dependencies: []
+    - declaration: "Chess.Strip.upperP"
+      file: "ChessPerfectPlay/Chess5154/StripFamilies.lean"
+      sorry_count: 0
+      axioms: ["propext", "Quot.sound", "Classical.choice"]
+      comparator_config: "comparator.json"
+      literature_dependencies: []
+    - declaration: "Chess.Strip.upperQ"
+      file: "ChessPerfectPlay/Chess5154/StripFamilies.lean"
+      sorry_count: 0
+      axioms: ["propext", "Quot.sound", "Classical.choice"]
+      comparator_config: "comparator.json"
+      literature_dependencies: []
+    - declaration: "Chess.Strip.sharp_growth"
+      file: "ChessPerfectPlay/Chess5154/StripRate.lean"
+      sorry_count: 0
+      axioms: ["propext", "Quot.sound", "Classical.choice"]
+      comparator_config: "comparator.json"
+      literature_dependencies: []
+    - declaration: "Chess.Strip.white_exact"
+      file: "ChessPerfectPlay/Chess5154/StripTiles.lean"
+      sorry_count: 0
+      axioms: ["propext", "Quot.sound", "Classical.choice"]
+      comparator_config: "comparator.json"
+      literature_dependencies: []
+
+automation:
+  methods:
+    - method: "agent"
+      framework: "OpenAI Codex"
+      tool_setup: >-
+        Codex assisted with proof development and Lean formalization, source
+        extraction, module-system adaptation, axiom auditing, exact Comparator
+        comparison and preparation of the mathematical and bibliographic account.
+  notes: >-
+    Local build and verification records are described in verification/REPORT.md.
+
+fidelity:
+  divergences: >-
+    The clock-free generalized Gardner relation excludes draw claims and
+    automatic dead-position, move-count and repetition termination. This
+    differs from the original full FIDE-oriented Formal Conjectures model,
+    from which only the named piece primitives are extracted. The port
+    preserves the nine theorem signatures. It changes module visibility,
+    deprecated tactic names and a scoped elaboration limit; the direction
+    match is expressed by Color.casesOn, with a by-cases equality check
+    in scripts/PortFidelity.lean. See source-provenance.json.
+
+review:
+  status: "author-reviewed"
+  reviewers:
+    - "Bo Cowgill (responsible author and maintainer)"
+  notes: >-
+    Bo Cowgill confirmed that he reviewed this result and is the responsible
+    author and maintainer. The preceding local agent self-assessment included
+    a scoped statement, quantifier, source, proof-assembly and prior-work
+    audit, together with Lean verification. See verification/REPORT.md and
+    novelty-audit.md.
+
+acknowledgements: >-
+  We acknowledge Mhalla and Prost's Gardner analysis, the Formal Conjectures
+  Authors, and the Lean and Mathlib contributors.

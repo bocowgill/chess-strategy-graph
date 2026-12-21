@@ -1,0 +1,1 @@
+PASS: direction agrees with the original match by cases.

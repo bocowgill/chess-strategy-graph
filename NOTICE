@@ -1,0 +1,6 @@
+Copyright 2026 Bo Cowgill
+
+Chess.Piece, Chess.PieceKind, Chess.Color and Chess.StrictlyBetween
+are reproduced from the Formal Conjectures chess model, Copyright 2026
+The Formal Conjectures Authors, under the Apache License, Version 2.0.
+Their license notice is preserved in StripPrimitives.lean and Challenge.lean.

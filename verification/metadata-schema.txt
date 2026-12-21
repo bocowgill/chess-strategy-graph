@@ -1,0 +1,1 @@
+PASS: formalization.yaml v0.4 schema, nine declaration records and confirmed author-reviewed status.
